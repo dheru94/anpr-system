@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+ultralytics
+torch
+opencv-python
+python-multipart
+
